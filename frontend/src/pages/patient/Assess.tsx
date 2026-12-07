@@ -83,7 +83,7 @@ export function SymptomAssessment() {
       ecg: f.hasReports && f.ecg ? f.ecg : null, max_hr: f.hasReports ? num(f.maxHr) : null, st_depression: f.hasReports ? num(f.st) : null,
     } }),
     onSuccess: (a) => {
-      try { window.sessionStorage.removeItem(DRAFT); } catch { /* storage unavailable */ }
+      try { window.sessionStorage.removeItem(DRAFT); } catch { void 0; }
       void queryClient.invalidateQueries();
       toast.success("Assessment saved.");
       navigate(`/app/assessments/${a.id}`);

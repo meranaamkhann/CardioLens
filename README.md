@@ -22,7 +22,7 @@ Patients and clinicians share a longitudinal record: 46 lab biomarkers with typi
 | Researchers | Paper-protocol replication, uploads of multi-site datasets, 4-model cross-hospital validation, calibration, decision curves, recalibration, missing-data and subgroup analysis, PDF and CSV reports, model registry |
 | Public | Landing page, anonymous quick check, evidence page with the model card |
 
-Read `docs/ARCHITECTURE.md` for the design, `docs/RESEARCH.md` for the methodology and the issues found in the paper, and `docs/DEPLOYMENT.md` for operations.
+Read `docs/PROBLEM_STATEMENT.md` for the problem and its limits, `docs/ARCHITECTURE.md` for the design, `docs/RESEARCH.md` for the methodology and the issues found in the paper, and `docs/DEPLOYMENT.md` for operations.
 
 ## Run locally
 
@@ -53,7 +53,7 @@ Set `POSTGRES_PASSWORD` and `SECRET_KEY` in `.env`. The app is served on http://
 
 ## Tests
 
-    cd backend && python -m pytest        # 103 tests: auth, health record (biomarkers, trends, alerts, medications, interactions, CSV, access control), authorization, assessments, clinic isolation, uncertainty and second opinion, data export and deletion, research methodology, uploads, reports, migrations, end-to-end workflow
+    cd backend && python -m pytest        # 104 tests: auth, health record (biomarkers, trends, alerts, medications, interactions, CSV, access control), authorization, assessments, clinic isolation, uncertainty and second opinion, data export and deletion, research methodology, uploads, reports, migrations, end-to-end workflow
     cd frontend && npm test               # 39 tests: health record workflows, API client, routing, the symptom stepper, draft restore, account deletion, queue filters, run comparison, accessibility preferences, assessment and research views rendered from real API responses
     cd frontend && npm run build          # type-check and production build
 
